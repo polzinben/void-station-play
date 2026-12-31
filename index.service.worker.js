@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798679688|3829831';
+const CACHE_VERSION = '1798680372|3778485';
 /** @type {string} */
 const CACHE_PREFIX = 'Void Station - T-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
